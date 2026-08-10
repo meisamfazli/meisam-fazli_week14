@@ -1,0 +1,541 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+  background-color: #ddd7d7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+.message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+
+  background-color: #5d9bd3;
+  color: white;
+
+  padding: 15px 25px;
+
+  border-radius: 5px;
+
+  z-index: 1000;
+
+  font-size: 15px;
+}
+
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  margin-bottom: 15px;
+}
+
+.circle-button {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  border: 1px solid #777;
+
+  background-color: #eee;
+
+  font-size: 25px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.circle-button:hover {
+  background-color: #d5d5d5;
+  
+}
+
+.top input {
+  flex: 1;
+
+  height: 40px;
+
+  border: 1px solid #999;
+
+  padding: 5px 10px;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.top input:focus {
+  border-color: #5d9bd3;
+}
+
+.contacts {
+  border-right: 3px solid #777;
+}
+
+.contact {
+  min-height: 60px;
+
+  display: flex;
+  align-items: center;
+
+  border-bottom: 1px solid #888;
+
+  background-color: #d3d6d8;
+}
+
+.contact-name {
+  width: 25%;
+
+  padding-right: 20px;
+
+  font-size: 15px;
+}
+
+.contact-email {
+  width: 60%;
+
+  text-align: center;
+
+  direction: ltr;
+
+  font-size: 14px;
+}
+
+.contact-options {
+  width: 15%;
+
+  text-align: center;
+}
+
+.dots {
+  border: none;
+
+  background: transparent;
+
+  font-size: 20px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  padding: 8px 15px;
+}
+
+.dots:hover {
+  background-color: #c1c4c6;
+
+  border-radius: 5px;
+}
+
+.no-result {
+  background-color: #d3d6d8;
+
+  border-bottom: 1px solid #888;
+
+  padding: 25px;
+
+  text-align: center;
+
+  color: #555;
+
+  font-size: 16px;
+}
+
+.form {
+  margin: 50px auto;
+
+  max-width: 900px;
+
+  background-color: #c7cbd0;
+
+  padding: 15px;
+
+  position: relative;
+
+  border-radius: 5px;
+}
+
+.back-button {
+  position: absolute;
+
+  top: -45px;
+  right: 0;
+
+  width: 35px;
+  height: 35px;
+
+  border-radius: 50%;
+
+  border: 1px solid #777;
+
+  background-color: #eee;
+
+  cursor: pointer;
+
+  font-size: 18px;
+
+  transition: 0.2s;
+}
+
+.back-button:hover {
+  background-color: #d5d5d5;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+
+  margin-bottom: 10px;
+
+  background-color: #aeb5bc;
+
+  padding: 8px;
+}
+
+.form-row label {
+  width: 30%;
+
+  font-size: 15px;
+}
+
+.form-row input {
+  width: 70%;
+
+  height: 30px;
+
+  border: 1px solid #888;
+
+  padding: 5px 8px;
+
+  outline: none;
+
+  direction: rtl;
+}
+
+.form-row input:focus {
+  border-color: #5d9bd3;
+}
+
+.form-row input[type="email"] {
+  direction: ltr;
+
+  text-align: left;
+}
+
+.form-row input[inputmode="numeric"] {
+  direction: ltr;
+
+  text-align: left;
+}
+
+.submit-button {
+  display: block;
+
+  margin: 20px auto 0;
+
+  padding: 8px 25px;
+
+  background-color: #b5e0b5;
+
+  border: 1px solid #7eaa7e;
+
+  cursor: pointer;
+
+  border-radius: 4px;
+
+  font-size: 15px;
+
+  transition: 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #9fd29f;
+}
+
+.modal-background {
+  position: fixed;
+
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  background-color: rgba(0, 0, 0, 0.55);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  z-index: 500;
+
+  padding: 20px;
+}
+
+.menu-modal {
+  width: 350px;
+
+  max-width: 100%;
+
+  background-color: #e1e4e7;
+
+  border-radius: 8px;
+
+  padding: 40px;
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 30px;
+}
+
+.menu-modal button {
+  border: none;
+
+  padding: 12px 35px;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+
+  transition: 0.2s;
+}
+
+.edit-button {
+  background-color: #e6d18c;
+}
+
+.edit-button:hover {
+  background-color: #d9c277;
+}
+
+.delete-button {
+  background-color: #ed8989;
+}
+
+.delete-button:hover {
+  background-color: #df7171;
+}
+
+.confirm-modal {
+  width: 70%;
+
+  max-width: 750px;
+
+  min-height: 250px;
+
+  background-color: #e1e4e7;
+
+  border-radius: 10px;
+
+  padding: 40px;
+
+  text-align: center;
+
+  font-size: 20px;
+}
+
+.confirm-modal p {
+  margin: 10px 0;
+}
+
+.modal-buttons {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 150px;
+
+  margin-top: 50px;
+}
+
+.modal-buttons button {
+  border: none;
+
+  padding: 12px 35px;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  border-radius: 5px;
+
+  transition: 0.2s;
+}
+
+.confirm-delete {
+  background-color: #ef8585;
+}
+
+.confirm-delete:hover {
+  background-color: #df6f6f;
+}
+
+.confirm-edit {
+  background-color: #72aee3;
+
+  color: white;
+}
+
+.confirm-edit:hover {
+  background-color: #5f9bd0;
+}
+
+.cancel-button {
+  background-color: #aebdcc;
+}
+
+.cancel-button:hover {
+  background-color: #98aaba;
+}
+
+
+@media (max-width: 700px) {
+  .container {
+    width: 95%;
+  }
+
+  .top {
+    gap: 10px;
+  }
+
+  .circle-button {
+    width: 45px;
+    height: 45px;
+  }
+
+  .contact {
+    min-height: 55px;
+  }
+
+  .contact-name {
+    width: 30%;
+
+    padding-right: 10px;
+
+    font-size: 13px;
+  }
+
+  .contact-email {
+    width: 55%;
+
+    font-size: 11px;
+  }
+
+  .contact-options {
+    width: 15%;
+  }
+
+  .form-row {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 7px;
+  }
+
+  .form-row label {
+    width: 100%;
+  }
+
+  .form-row input {
+    width: 100%;
+  }
+
+  .confirm-modal {
+    width: 95%;
+
+    padding: 25px;
+
+    font-size: 17px;
+  }
+
+  .modal-buttons {
+    gap: 30px;
+
+    margin-top: 35px;
+  }
+
+  .modal-buttons button {
+    padding: 10px 20px;
+
+    font-size: 15px;
+  }
+
+  .menu-modal {
+    width: 90%;
+
+    padding: 30px 20px;
+
+    gap: 15px;
+  }
+
+  .menu-modal button {
+    padding: 10px 25px;
+  }
+.select-box {
+  width: 10%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.select-box input {
+  width: 18px;
+  height: 18px;
+
+  cursor: pointer;
+}
+
+.selected-contact {
+  background-color: #b9cde0;
+}
+
+
+.delete-selected-button {
+  height: 50px;
+
+  padding: 0 20px;
+
+  border: 1px solid #777;
+
+  border-radius: 25px;
+
+  background-color: #ed8989;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.delete-selected-button:hover {
+  background-color: #df7171;
+}
+
+.selected-text {
+  white-space: nowrap;
+
+  font-size: 14px;
+
+  color: #444;
+}
+}
